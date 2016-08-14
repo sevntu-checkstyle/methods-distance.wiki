@@ -3,5 +3,3 @@ are documented in following papers(russian):
 - [AnnotationLocationCheck](https://docs.google.com/document/d/1Q2kiq83x2VGlnr2BAWrN7ENlDCbx7oMOzTOEIDWZd8A/edit)
 - [Checker](https://docs.google.com/document/d/17FCRCP3KtWIVSBN1EO4ZlcXXOYcfqCncMuY_YmU5xGQ/edit)
 - [TranslationCheck](https://docs.google.com/document/d/1eBxEULldTqDPCZrkMAisXgyyd39MlmLtDKAM_RrDFAE/edit)
-
-Some details about penalty function listed [here](https://docs.google.com/document/d/16NdHplNT3jbg1T4Rg9MpE-iUkjEH7rHVO0Xj4z5ltI0/edit).
